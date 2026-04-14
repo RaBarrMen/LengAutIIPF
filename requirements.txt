@@ -1,0 +1,16 @@
+# GUI
+PyQt6==6.7.0
+PyQt6-sip==13.6.0
+
+# Visualización de autómatas
+networkx==3.2.1
+matplotlib==3.8.2
+graphviz==0.20.1
+
+# Utilidades
+pydantic==2.5.0
+colorama==0.4.6
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
